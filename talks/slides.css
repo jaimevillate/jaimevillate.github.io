@@ -1,0 +1,103 @@
+* { box-sizing: border-box; }
+a:link {
+    color: #00f;
+    text-decoration: none
+}
+a:visited { color: #90e }
+a:hover, span.button:hover {
+    background-color: #fffff0;
+    color: #9932cc;
+}
+.clearfix:after, main:after, section:after, header:after, div.site-map::before, div.site-map:after, div.example:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+br.clear { clear: both; }
+body {
+    background-color: white;
+    margin: 0;
+    font-family: Helvetica, Verdana, Arial, sans-serif;
+    font-size: calc(15px + 0.390625vw);
+}
+pre, tt, code { font-family: "Courier New", "DejaVu Sans Mono", monospace }
+section {
+    width: 100%;
+    padding: 0.5em 5em 2em 5em;
+}
+h1 {
+    text-align: center;
+    font-size: 2.2em;
+    color: #803300;
+    text-shadow: 1px 1px 2px black;
+}
+h2 {
+    padding-top: 2em;
+}
+img.right {
+    float: right;
+    margin-left: 15px;
+}
+img.left {
+    float: left;
+    margin-right: 15px;
+}
+img.center {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+.img-1 { max-width: 5%; height: auto; }
+.img-2 { max-width: 10%; height: auto; }
+.img-3 { max-width: 15%; height: auto; }
+.img-4 { max-width: 20%; height: auto; }
+.img-5 { max-width: 25%; height: auto; }
+.img-6 { max-width: 30%; height: auto; }
+.img-7 { max-width: 35%; height: auto; }
+.img-8 { max-width: 40%; height: auto; }
+.img-9 { max-width: 45%; height: auto; }
+.img-10 { max-width: 50%; height: auto; }
+.img-11 { max-width: 55%; height: auto; }
+.img-12 { max-width: 60%; height: auto; }
+.img-13 { max-width: 65%; height: auto; }
+.img-14 { max-width: 70%; height: auto; }
+.img-15 { max-width: 75%; height: auto; }
+.img-16 { max-width: 80%; height: auto; }
+.img-17 { max-width: 85%; height: auto; }
+.img-18 { max-width: 90%; height: auto; }
+.img-19 { max-width: 95%; height: auto; }
+.img-20 { max-width: 100%; height: auto; }
+div.center {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+div.cols-2 {
+    float: left;
+    width: 47%; margin: 1%; }
+li { padding-bottom: 1em; }
+br {
+    clear: both;
+}
+table.spacious th { padding: 0.5em; }
+table.spacious td { padding: 0.5em; }
+table.borders { border-collapse: collapse; }
+table.borders td, table.borders th {
+    border: 1px solid #009;
+    padding: 0.5em;
+}
+table.center {
+    margin-left: auto;
+    margin-right: auto;
+}
+.center {
+    text-align: center;
+}
+footer {
+    padding: 1em;
+    top: auto;
+    text-align: center;
+    bottom: 0;
+    border-bottom: none;
+    border-top: 1px solid #33a;
+}

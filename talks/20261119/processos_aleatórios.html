@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Processos aleatórios</title>
+<link rel="stylesheet" href="../slides.css">
+<link rel="icon" type="image/svg+xml" href="../../img/favicon.svg">
+<link rel="alternate icon" href="../../img/favicon.ico">
+</head>
+<body>
+<img class="img-19 center" src="img/FEUP-Boost.png" alt="FEUP Boost"
+     width="3596" height="243">
+<section>
+<h1>Processos aleatórios</h1>
+<p>
+O estado pode mudar produzindo diferentes resultados, cada um com uma
+determinada probabilidade.
+</p>
+<p>
+<h2>Exemplos</h2>
+<ol>
+<li>Lançamento de uma moeda. O resultado pode ser cara, com probabilidade
+1/2, ou coroa, com probabilidade 1/2.</li>
+<li>Retirar uma carta de um baralho. Há 52 possíveis resultados, cada um com
+probabilidade 1/52.</li>
+<li>Numa cidade, quando num dia não chove, no dia seguinte a probabilidade
+de que também não chova é de 7/10 e a probabilidade de que chova é 3/10.
+Mas se num dia chove, no dia seguinte a probabilidade de voltar a chover
+é 2/5 e a probabilidade de que não chova é 3/5.</li>
+</ol>
+<p>
+Este último exemplo representa-se melhor por meio de um gráfico, onde
+<i>N</i> representa um dia sem chuva e <i>C</i> um dia com chuva:
+</p>
+<img class="img-12 center" src="img/Markov.png" width="1046" height="309">
+<p>
+Ou, ainda, usando matrizes:
+</p>
+<p>
+<math id="eqn1" display="inline"><mrow><mi>N</mi><mi>⟶</mi><mo>(</mo><mtable><mtr><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo></mrow></math>&emsp;&emsp;
+<math id="eqn2" display="inline"><mrow><mi>C</mi><mi>⟶</mi><mo>(</mo><mtable><mtr><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>1</mn></mtd></mtr></mtable><mo>)</mo></mrow></math>&emsp;&emsp;
+Processo <math id="eqn3" display="inline"><mrow><mi>⟶</mi><mo>(</mo><mtable><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>7</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mstyle></mtd><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>5</mn></mrow></mfrac></mstyle></mtd></mtr><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mstyle></mtd><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn></mrow><mrow><mn>5</mn></mrow></mfrac></mstyle></mtd></mtr></mtable><mo>)</mo></mrow></math>
+</p>
+<p>
+Se na segunda-feira não chove, a previsão do tempo para os dias seguintes
+obtém-se multiplicando o estado do dia anterior pela matriz do processo:
+</p>
+<p>
+Terça-feira: <math id="eqn4" display="inline"><mrow><mo>(</mo><mtable><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>7</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mstyle></mtd><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>5</mn></mrow></mfrac></mstyle></mtd></mtr><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mstyle></mtd><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn></mrow><mrow><mn>5</mn></mrow></mfrac></mstyle></mtd></mtr></mtable><mo>)</mo></mrow></math>
+<math id="eqn5" display="inline"><mrow><mo>(</mo><mtable><mtr><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo><mo>=</mo></mrow></math>
+<math id="eqn6" display="inline"><mrow><mo>(</mo><mtable><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>7</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mstyle></mtd></mtr><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mstyle></mtd></mtr></mtable><mo>)</mo></mrow></math>
+</p>
+<br>
+<p>
+Quarta-feira: <math id="eqn7" display="inline"><mrow><mo>(</mo><mtable><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>7</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mstyle></mtd><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>5</mn></mrow></mfrac></mstyle></mtd></mtr><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mstyle></mtd><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn></mrow><mrow><mn>5</mn></mrow></mfrac></mstyle></mtd></mtr></mtable><mo>)</mo><mo>(</mo><mtable><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>7</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mstyle></mtd></mtr><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mstyle></mtd></mtr></mtable><mo>)</mo><mo>=</mo><mo>(</mo><mtable><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>67</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mstyle></mtd></mtr><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>33</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mstyle></mtd></mtr></mtable><mo>)</mo></mrow></math>
+</p>
+<br>
+<p>
+Quinta-feira: <math id="eqn8" display="inline"><mrow><mo>(</mo><mtable><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>7</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mstyle></mtd><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>5</mn></mrow></mfrac></mstyle></mtd></mtr><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mstyle></mtd><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn></mrow><mrow><mn>5</mn></mrow></mfrac></mstyle></mtd></mtr></mtable><mo>)</mo><mo>(</mo><mtable><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>67</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mstyle></mtd></mtr><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>33</mn></mrow><mrow><mn>100</mn></mrow></mfrac></mstyle></mtd></mtr></mtable><mo>)</mo><mo>=</mo><mo>(</mo><mtable><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>667</mn></mrow><mrow><mn>1000</mn></mrow></mfrac></mstyle></mtd></mtr><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>333</mn></mrow><mrow><mn>1000</mn></mrow></mfrac></mstyle></mtd></mtr></mtable><mo>)</mo></mrow></math>
+</p>
+<p>
+Na segunda-feira, a previsão para a próxima quinta-feira é que há
+33.3% de probabilidade de chuva.
+</p>
+<p>
+Mas na quarta-feira ou chove ou não chove. Se na quarta-feira chove, então
+a previsão do tempo para a quinta-feira passa a ser:
+</p>
+<p>
+Quinta-feira: <math id="eqn9" display="inline"><mrow><mo>(</mo><mtable><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>7</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mstyle></mtd><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>5</mn></mrow></mfrac></mstyle></mtd></mtr><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>10</mn></mrow></mfrac></mstyle></mtd><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn></mrow><mrow><mn>5</mn></mrow></mfrac></mstyle></mtd></mtr></mtable><mo>)</mo></mrow></math>
+<math id="eqn10" display="inline"><mrow><mo>(</mo><mtable><mtr><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>1</mn></mtd></mtr></mtable><mo>)</mo><mo>=</mo></mrow></math>
+<math id="eqn11" display="inline"><mrow><mo>(</mo><mtable><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>5</mn></mrow></mfrac></mstyle></mtd></mtr><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn></mrow><mrow><mn>5</mn></mrow></mfrac></mstyle></mtd></mtr></mtable><mo>)</mo></mrow></math>
+</p>
+<p>Ou seja, a previsão de chuva para quinta-feira passa a ser 40%.</p>
+<h2>Matrizes estocásticas</h2>
+<p>
+Todas as matrizes na secção anterior estão compostas por números positivos,
+menores ou iguais a 1, e a soma dos números em cada coluna é igual a 1.
+</p>
+<p>
+O estado da cidade é um &quot;bit&quot; de informação, e a sua matriz
+não tem que ter apenas 1 e 0, mas dois números positivos com soma
+igual a 1. No entanto, esses estados são <b>previsões</b>; o estado
+real observado em cada dia é uma matriz com um 0 e um 1.
+</p>
+<p>
+Uma melhor previsão do tempo terá em conta o estado de outras cidades
+vizinhas (muitos bits).
+</p>
+</section>
+<footer>
+<a href="algoritmos.html" accesskey="a">&#8249;Anterior</a><span style="padding:5px"></span>
+<a href="./index.html" accesskey="i">Índice&#8963;</a><span style="padding:5px"></span>
+<a href="mecânica_quântica.html" accesskey="p">Próxima &#8250;</a>
+</footer>
+</body>
+</html>

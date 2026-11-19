@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matrizes unitárias</title>
+<link rel="stylesheet" href="../slides.css">
+<link rel="icon" type="image/svg+xml" href="../../img/favicon.svg">
+<link rel="alternate icon" href="../../img/favicon.ico">
+</head>
+<body>
+<img class="img-19 center" src="img/FEUP-Boost.png" alt="FEUP Boost"
+     width="3596" height="243">
+<section>
+<h1>Matrizes unitárias</h1>
+<p>
+Tal como no caso dos bits, qualquer alteração que possa ser efetuada a um
+qbit é representada por uma matriz de duas linhas e duas colunas.
+</p>
+<p>
+Em vez das 4 matrizes no caso de um bit, para um qbit existem
+infinitas matrizes. A condição de que a soma dos quadrados dos módulos
+das componentes do estado seja igual a 1, implica que a matriz seja
+<b>unitária</b>.
+</p>
+<p>
+Por simplicidade, consideremos apenas o caso de matrizes reais:
+</p>
+<p class="center">
+<math id="eqn1" display="inline"><mrow><mi>A</mi><mo>=</mo><mo>(</mo><mtable><mtr><mtd><msub><mi>a</mi><mrow><mn>1</mn><mo>,</mo><mn>1</mn></mrow></msub></mtd><mtd><msub><mi>a</mi><mrow><mn>1</mn><mo>,</mo><mn>2</mn></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>a</mi><mrow><mn>2</mn><mo>,</mo><mn>1</mn></mrow></msub></mtd><mtd><msub><mi>a</mi><mrow><mn>2</mn><mo>,</mo><mn>2</mn></mrow></msub></mtd></mtr></mtable><mo>)</mo></mrow></math>
+&emsp;<math id="eqn2" display="inline"><mrow><msub><mi>a</mi><mrow><mn>1</mn><mo>,</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>a</mi><mrow><mn>1</mn><mo>,</mo><mn>2</mn></mrow></msub><mo>,</mo><msub><mi>a</mi><mrow><mn>2</mn><mo>,</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>a</mi><mrow><mn>2</mn><mo>,</mo><mn>2</mn></mrow></msub></mrow></math>&ensp;números reais
+</p>
+<p>
+As condições para que <math id="eqn3" display="inline"><mrow><mi>A</mi></mrow></math> seja unitária são:
+</p>
+<p class="center">
+<math id="eqn4" display="inline"><mrow><msubsup><mi>a</mi><mrow><mn>1</mn><mo>,</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>a</mi><mrow><mn>2</mn><mo>,</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>=</mo><mn>1</mn></mrow></math>,&emsp;&emsp;<math id="eqn5" display="inline"><mrow><msubsup><mi>a</mi><mrow><mn>1</mn><mo>,</mo><mn>2</mn></mrow><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>a</mi><mrow><mn>2</mn><mo>,</mo><mn>2</mn></mrow><mn>2</mn></msubsup><mo>=</mo><mn>1</mn></mrow></math>,&emsp;&emsp;
+<math id="eqn6" display="inline"><mrow><msub><mi>a</mi><mrow><mn>1</mn><mo>,</mo><mn>1</mn></mrow></msub><msub><mi>a</mi><mrow><mn>1</mn><mo>,</mo><mn>2</mn></mrow></msub><mo>+</mo><msub><mi>a</mi><mrow><mn>2</mn><mo>,</mo><mn>1</mn></mrow></msub><msub><mi>a</mi><mrow><mn>2</mn><mo>,</mo><mn>2</mn></mrow></msub><mo>=</mo><mn>0</mn></mrow></math>
+</p>
+<h2>Exemplo</h2>
+<p class="center">
+<math id="eqn7" display="inline"><mrow><mi>A</mi><mo>=</mo><mo>(</mo><mtable><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></mstyle></mtd><mtd><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></mstyle></mtd></mtr><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></mstyle></mtd><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></mstyle></mtd></mtr></mtable><mo>)</mo></mrow></math>
+</p>
+<p>
+Se o estado inicial for <math id="eqn8" display="inline"><mrow><mo>(</mo><mtable><mtr><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo></mrow></math> após multiplicar
+pela matriz <math id="eqn9" display="inline"><mrow><mi>A</mi></mrow></math> o estado passa a ser:
+</p>
+<p class="center">
+<math id="eqn10" display="inline"><mrow><mo>(</mo><mtable><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></mstyle></mtd><mtd><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></mstyle></mtd></mtr><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></mstyle></mtd><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></mstyle></mtd></mtr></mtable><mo>)</mo></mrow></math>
+<math id="eqn11" display="inline"><mrow><mo>(</mo><mtable><mtr><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo><mo>=</mo></mrow></math>
+<math id="eqn12" display="inline"><mrow><mo>(</mo><mtable><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></mstyle></mtd></mtr><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></mstyle></mtd></mtr></mtable><mo>)</mo></mrow></math>
+</p>
+<p>
+Ou seja, 1/2 de probabilidade de cada um dos dois valores. É como se
+tivéssemos atirado para o ar uma moeda que estava inicial mente em cara.
+Multiplicando novamente pela matriz, o novo estado será:
+</p>
+<p class="center">
+<math id="eqn13" display="inline"><mrow><mo>(</mo><mtable><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></mstyle></mtd><mtd><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></mstyle></mtd></mtr><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></mstyle></mtd><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></mstyle></mtd></mtr></mtable><mo>)</mo><mo>(</mo><mtable><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></mstyle></mtd></mtr><mtr><mtd><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></mstyle></mtd></mtr></mtable><mo>)</mo></mrow></math>
+<math id="eqn14" display="inline"><mrow><mo>=</mo><mo>(</mo><mtable><mtr><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>1</mn></mtd></mtr></mtable><mo>)</mo></mrow></math>
+</p>
+<p>
+Que é um resultado surpreendente: se enquanto a &quot;moeda quântica&quot;
+roda no ar damos-lhe otro impulso igual ao inicial, ela deixa de rodar e
+continua a subir sempre com a coroa para cima!
+</p>
+<p>
+Isto é possível no caso quântico, e não no caso não-quântico, porque
+os elementos da matriz quântica podem ser negativos.
+</p>
+<h2>Portas lógicas quânticas</h2>
+<p>
+Num circuito quântico, o efeito de multiplicar por uma matriz
+unitária é obtido usando várias portas quânticas.
+</p>
+</section>
+<footer>
+<a href="qbits.html" accesskey="a">&#8249;Anterior</a><span style="padding:5px"></span>
+<a href="./index.html" accesskey="i">Índice&#8963;</a><span style="padding:5px"></span>
+<a href="computadores_quânticos.html" accesskey="p">Próxima &#8250;</a>
+</footer>
+</body>
+</html>

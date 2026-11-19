@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Algoritmos</title>
+<link rel="stylesheet" href="../slides.css">
+<link rel="icon" type="image/svg+xml" href="../../img/favicon.svg">
+<link rel="alternate icon" href="../../img/favicon.ico">
+</head>
+<body>
+<img class="img-19 center" src="img/FEUP-Boost.png" alt="FEUP Boost"
+     width="3596" height="243">
+<section>
+<h1>Algoritmos</h1>
+<div class="cols-2">
+<p>Um algoritmo modifica o estado inicial da memoria do computador
+produzindo um estado final.</p>
+</div>
+<div class="cols-2">
+<br><br>
+<img class="img-20 center" src="img/algoritmo.png" width="805" height="103">
+</div>
+<br>
+<h2>Memoria com um único bit</h2>
+<div class="cols-2">
+<ul>
+<li>Os estados inicial e final são o número 0 ou 1.</li>
+<li>Um algoritmo <i>A</i> representa-se por uma tabela 2 por 2, com
+valores 0 ou 1.</li>
+<li>Cada número 1 na tabela mostra o valor final para cada valor inicial.</li>
+</ul>
+</div>
+<div class="cols-2">
+<p style="text-align: center">estado inicial a vermelho<br>
+estado final a verde</p>
+<table class="borders center">
+<tr><td><i>A</i></td><td><span style="color:red">0</span></td><td><span style="color:red">1</span></td></tr>
+<tr><td><span style="color:limegreen">0</span></td><td>0</td><td>1</td></tr>
+<tr><td><span style="color:limegreen">1</span></td><td>1</td><td>0</td></tr>
+</table>
+</div>
+<br>
+<p>No exemplo anterior, se o estado inicial for zero, passa a ser 1, e
+ser for 1 passa a ser zero.</p>
+<p>O algoritmo <i>A</i> e os possíveis estados podem ser representados por
+matrizes:</p>
+<p>
+Estado 0 <math id="eqn1" display="inline"><mrow><mi>⟶</mi><mo>(</mo><mtable><mtr><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo></mrow></math>&emsp;&emsp;
+Estado 1 <math id="eqn2" display="inline"><mrow><mi>⟶</mi><mo>(</mo><mtable><mtr><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>1</mn></mtd></mtr></mtable><mo>)</mo></mrow></math>&emsp;&emsp;
+A <math id="eqn3" display="inline"><mrow><mi>⟶</mi></mrow></math> matriz lógica<math id="eqn4" display="inline"><mrow><mo>=</mo><mo>(</mo><mtable><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo></mrow></math>
+</p>
+<p>O estado final obtém-se multiplicando a matriz lógica pela matriz
+do estado inicial:</p>
+<div class="cols-2">
+<math id="eqn5" display="inline"><mrow><mo>(</mo><mtable><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo><mo>(</mo><mtable><mtr><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo><mo>=</mo><mo>(</mo><mtable><mtr><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>1</mn></mtd></mtr></mtable><mo>)</mo></mrow></math>
+</div>
+<div class="cols-2">
+<math id="eqn6" display="inline"><mrow><mo>(</mo><mtable><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo><mo>(</mo><mtable><mtr><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>1</mn></mtd></mtr></mtable><mo>)</mo><mo>=</mo><mo>(</mo><mtable><mtr><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo></mrow></math>
+</div>
+<br><br>
+<div class="center"
+     style="border: 1px solid; background-color: #cff; width: 70%; padding:1em">
+<p style="text-align: center">O produto entre matrizes define-se assim:<br><br>
+<math id="eqn7" display="inline"><mrow><mo>(</mo><mtable><mtr><mtd><mi>a</mi></mtd><mtd><mi>b</mi></mtd></mtr><mtr><mtd><mi>c</mi></mtd><mtd><mi>d</mi></mtd></mtr></mtable><mo>)</mo><mo>(</mo><mtable><mtr><mtd><mi>e</mi></mtd></mtr><mtr><mtd><mi>f</mi></mtd></mtr></mtable><mo>)</mo><mo>=</mo><mo>(</mo><mtable><mtr><mtd><mi>a</mi><mi>e</mi><mo>+</mo><mi>b</mi><mi>f</mi></mtd></mtr><mtr><mtd><mi>c</mi><mi>e</mi><mo>+</mo><mi>d</mi><mi>f</mi></mtd></mtr></mtable><mo>)</mo></mrow></math></p>
+</div>
+<p>Cada coluna numa matriz lógica pode ter apenas um 1 (resultado
+único).</p>
+<p>Existem apenas 4 matrizes lógicas para um bit:</p>
+<p class="center">
+<math id="eqn8" display="inline"><mrow><msub><mi>A</mi><mn>1</mn></msub><mo>=</mo><mo>(</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr></mtable><mo>)</mo></mrow></math>&emsp;&emsp;
+<math id="eqn9" display="inline"><mrow><msub><mi>A</mi><mn>2</mn></msub><mo>=</mo><mo>(</mo><mtable><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo></mrow></math>&emsp;&emsp;
+<math id="eqn10" display="inline"><mrow><msub><mi>A</mi><mn>3</mn></msub><mo>=</mo><mo>(</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo></mrow></math>&emsp;&emsp;
+<math id="eqn11" display="inline"><mrow><msub><mi>A</mi><mn>4</mn></msub><mo>=</mo><mo>(</mo><mtable><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>1</mn></mtd><mtd><mn>1</mn></mtd></mtr></mtable><mo>)</mo></mrow></math>
+</p>
+<p><math id="eqn12" display="inline"><mrow><msub><mi>A</mi><mn>1</mn></msub></mrow></math> não modifica o estado. <math id="eqn13" display="inline"><mrow><msub><mi>A</mi><mn>2</mn></msub></mrow></math> troca o estado. <math id="eqn14" display="inline"><mrow><msub><mi>A</mi><mn>3</mn></msub></mrow></math> produz
+sempre o estado final 0. <math id="eqn15" display="inline"><mrow><msub><mi>A</mi><mn>4</mn></msub></mrow></math> produz sempre o estado final 1.</p>
+<h2>Memoria com 4 bits</h2>
+<p>Com quatro bits já é possível, por exemplo, armazenar dois números <math id="eqn16" display="inline"><mrow><mi>x</mi></mrow></math> e
+<math id="eqn17" display="inline"><mrow><mi>y</mi></mrow></math>, entre 0 e 3, um a seguir ao outro.</p>
+<p><b>Exemplo</b>: estado inicial 1011 &rarr; os dois números em binário são 10
+e 11; <math id="eqn18" display="inline"><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow></math> e <math id="eqn19" display="inline"><mrow><mi>y</mi><mo>=</mo><mn>3</mn></mrow></math> em decimal. O algoritmo que soma números produz o estado
+final <math id="eqn20" display="inline"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>5</mn></mrow></math>, ou seja, 0101.</p>
+<p>A matriz de cada estado tem uma coluna com um único 1 e 15 zeros.</p>
+<p>Segundo a posição do 1 os valores dos bits são: 0000, 0001, 0010,
+0011, &hellip; 1111.</p>
+<p>A matriz lógica da soma é a seguinte:</p>
+<div class="center">
+<math id="eqn21" display="inline"><mrow><mi>S</mi><mo>=</mo><mo>(</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo></mrow></math>
+</div>
+<p>Existem em total 16×16=256 matrizes lógicas para 16 bits (dois
+delas são a soma e o produto).</p>
+<h2>Observações</h2>
+<ol>
+<li>Cada coluna de <i>S</i> tem apenas um número 1.</li>
+<li>Ha linhas com vários uns (mesmo resultado) e linhas sem nenhum um
+(resultados impossíveis).</li>
+<li>Não é possível subtrair ou dividir, porque no sistema usado não é
+possível representar números negativos, nem frações ou números com
+vírgula.</li>
+<li>O mesmo resultado de multiplicar pela matriz <i>S</i> pode ser obtido
+aplicando várias operações simples apenas entre dois dos quatro bits:</li>
+</ol>
+<img class="img-16 center" src="img/algoritmo_4.png" width="1146" height="280">
+<p>Com muitos bytes há algoritmos mais interessantes: ordenar uma lista
+de números ou palavras, procurar uma palavra num texto, etc.</p>
+<p>Um algoritmo pode funcionar, em princípio, mas demorar muito tempo quando
+o tamanho dos dados for maior.</p>
+<h2>Portas lógicas</h2>
+<p>
+Num circuito eletrónico digital, o efeito de multiplicar por uma matriz
+lógica é obtido usando várias portas lógicas.
+</p>
+</section>
+<footer>
+<a href="armazenamento.html" accesskey="a">&#8249;Anterior</a><span style="padding:5px"></span>
+<a href="./index.html" accesskey="i">Índice&#8963;</a><span style="padding:5px"></span>
+<a href="processos_aleatórios.html" accesskey="p">Próxima &#8250;</a>
+</footer>
+</body>
+</html>
